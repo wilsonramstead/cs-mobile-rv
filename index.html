@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<!-- DEMO: remove noindex when site goes live -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>C&amp;S Mobile RV Services | Mobile RV Repair in Lake Wales, FL</title>
+<meta name="description" content="C&amp;S Mobile RV Services is a mobile RV repair business run by Chris &amp; Stacey, serving Lake Wales, Winter Haven and the Polk County RV community. Rated 5.0 from 33 Google reviews. Call (863) 604-8493.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="C&amp;S Mobile RV Services">
+<meta property="og:title" content="C&amp;S Mobile RV Services | Mobile RV Repair in Lake Wales, FL">
+<meta property="og:description" content="Mobile RV repair, maintenance and air conditioning work from Chris &amp; Stacey. Rated 5.0 from 33 Google reviews. We come to your site.">
+<meta property="og:url" content="https://wilsoninnovations.net/cs-mobile-rv/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1652904276139-878ff8f3c9ab?q=75&amp;w=1600&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6b1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Mukta:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --burgundy:#6b1220;
+  --burgundy-deep:#4b0b16;
+  --burgundy-lift:#8a1a2b;
+  --tan:#c1904f;
+  --tan-soft:#e6c894;
+  --tan-tint:#fbf5ec;
+  --ink:#1d1518;
+  --ink-soft:#54474b;
+  --ink-faint:#7d6f73;
+  --paper:#ffffff;
+  --mist:#f7f3f0;
+  --line:rgba(29,21,24,.13);
+  --line-soft:rgba(29,21,24,.07);
+  --shadow-sm:0 1px 2px rgba(29,21,24,.06),0 6px 18px rgba(29,21,24,.06);
+  --shadow-md:0 2px 4px rgba(29,21,24,.07),0 16px 40px rgba(29,21,24,.09);
+  --shadow-lg:0 4px 8px rgba(29,21,24,.08),0 30px 70px rgba(29,21,24,.14);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Mukta',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;
+  line-height:1.62;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.display{
+  font-family:'Alfa Slab One',Georgia,serif;
+  font-weight:400;
+  letter-spacing:-.005em;
+  margin:0;
+  text-wrap:balance;
+}
+p{margin:0}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:22px;padding-right:22px}
+.eyebrow{
+  display:flex;align-items:center;gap:10px;
+  font-size:.76rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--burgundy);margin-bottom:16px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--tan);border-radius:2px;flex:none}
+.eyebrow.on-dark{color:var(--tan-soft)}
+.eyebrow.on-dark::before{background:var(--tan-soft)}
+.lead{font-size:1.075rem;color:var(--ink-soft);max-width:60ch}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:14px 26px;border-radius:999px;
+  font-family:'Mukta',sans-serif;font-size:1.02rem;font-weight:700;letter-spacing:.01em;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;position:relative;overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s var(--ease),color .3s var(--ease);
+}
+.btn svg{flex:none}
+.btn-primary{background:var(--burgundy);color:#fff;box-shadow:0 2px 6px rgba(75,11,22,.28),0 14px 30px rgba(75,11,22,.24)}
+.btn-primary::after{
+  content:"";position:absolute;inset:0;transform:translateX(-120%);
+  background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.28) 50%,transparent 80%);
+  transition:transform .7s var(--ease);
+}
+.btn-primary:hover{background:var(--burgundy-lift);transform:translateY(-2px);box-shadow:0 4px 10px rgba(75,11,22,.3),0 22px 44px rgba(75,11,22,.3)}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn-outline{background:#fff;color:var(--burgundy);border-color:rgba(107,18,32,.28);box-shadow:var(--shadow-sm)}
+.btn-outline:hover{border-color:var(--burgundy);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn-tan{background:var(--tan-soft);color:var(--burgundy-deep);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+.btn-tan:hover{background:#f0d9ac;transform:translateY(-2px)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.93);
+  backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--line-soft);
+}
+.header-in{display:flex;align-items:center;gap:16px;min-height:74px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-width:0}
+.monogram{
+  flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--burgundy) 0%,var(--burgundy-deep) 100%);
+  color:var(--tan-soft);font-family:'Alfa Slab One',serif;font-size:1.02rem;line-height:1;
+  box-shadow:0 2px 5px rgba(75,11,22,.25),0 10px 22px rgba(75,11,22,.2);
+}
+.brand-text{min-width:0}
+.brand-name{
+  font-family:'Alfa Slab One',serif;font-size:1.02rem;line-height:1.14;color:var(--ink);
+  letter-spacing:-.01em;display:block;
+}
+.brand-sub{
+  display:block;font-size:.72rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-faint);margin-top:2px;
+}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{
+  text-decoration:none;font-size:.97rem;font-weight:600;color:var(--ink-soft);
+  padding:6px 0;position:relative;transition:color .25s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--tan);
+  transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease);border-radius:2px;
+}
+.nav a:hover{color:var(--burgundy)}
+.nav a:hover::after{transform:scaleX(1)}
+.header-call{min-height:46px;padding:11px 22px;font-size:.98rem}
+.header-call .full{display:inline}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:clamp(560px,86vh,800px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(100deg,rgba(45,7,14,.92) 0%,rgba(60,10,19,.8) 38%,rgba(60,10,19,.42) 68%,rgba(60,10,19,.3) 100%),
+    linear-gradient(to top,rgba(30,5,10,.6) 0%,transparent 45%);
+}
+.hero-in{padding-top:70px;padding-bottom:96px;color:#fff;width:100%}
+.hero h1{
+  font-size:clamp(1.98rem,5.4vw,3.45rem);line-height:1.1;max-width:16ch;color:#fff;
+  text-shadow:0 2px 30px rgba(20,3,7,.35);
+}
+.hero h1 .accent{color:var(--tan-soft)}
+.hero-sub{margin-top:20px;max-width:50ch;font-size:1.08rem;color:rgba(255,255,255,.9);line-height:1.6}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.trust-chip{
+  display:inline-flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:32px;
+  padding:14px 22px;border-radius:16px;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(10px);
+  box-shadow:0 20px 46px rgba(20,3,7,.3);max-width:100%;
+}
+.chip-cell{display:flex;align-items:center;gap:9px;font-size:.95rem;font-weight:600;color:#fff}
+.chip-cell strong{font-weight:800}
+.chip-div{width:1px;height:22px;background:rgba(255,255,255,.28)}
+.stars{display:inline-flex;gap:2px;color:var(--tan-soft)}
+.stars svg{width:15px;height:15px}
+.hero-sweep{
+  position:absolute;left:-2%;right:-2%;bottom:-2px;height:74px;background:var(--paper);
+  border-radius:50% 50% 0 0/100% 100% 0 0;z-index:1;
+}
+
+/* ---------- strip ---------- */
+.strip{background:var(--paper);border-bottom:1px solid var(--line-soft)}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding-top:12px;padding-bottom:34px}
+.strip-cell{padding:14px 18px;text-align:center;border-right:1px solid var(--line-soft)}
+.strip-cell:last-child{border-right:0}
+.strip-num{font-family:'Alfa Slab One',serif;font-size:1.42rem;color:var(--burgundy);line-height:1.2}
+.strip-lbl{font-size:.88rem;color:var(--ink-faint);font-weight:600;margin-top:4px;line-height:1.4}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.band{padding-top:88px;padding-bottom:88px}
+.band-mist{background:var(--mist);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.band-tan{background:var(--tan-tint);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.sec-head{max-width:62ch;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.72rem,3.4vw,3rem);line-height:1.14}
+.sec-head .lead{margin-top:18px}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px 32px;
+  box-shadow:var(--shadow-sm);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease);
+}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:rgba(107,18,32,.22)}
+.svc-icon{
+  width:52px;height:52px;border-radius:15px;display:grid;place-items:center;margin-bottom:20px;
+  background:linear-gradient(150deg,var(--burgundy) 0%,var(--burgundy-deep) 100%);
+  color:var(--tan-soft);box-shadow:0 10px 22px rgba(75,11,22,.22);
+}
+.svc-icon svg{width:25px;height:25px}
+.svc h3{font-size:1.15rem;line-height:1.28;margin-bottom:10px}
+.svc p{color:var(--ink-soft);font-size:.99rem;line-height:1.6}
+.svc-note{
+  margin-top:34px;font-size:.95rem;color:var(--ink-faint);
+  border-left:3px solid var(--tan);padding-left:16px;max-width:70ch;
+}
+
+/* ---------- warranty feature ---------- */
+.feature{background:linear-gradient(160deg,var(--burgundy) 0%,var(--burgundy-deep) 100%);color:#fff;overflow:hidden}
+.feature-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.feature h2{color:#fff;font-size:clamp(1.68rem,3.1vw,2.6rem);line-height:1.16}
+.feature p{color:rgba(255,255,255,.85);margin-top:18px;font-size:1.04rem;max-width:52ch}
+.quote-card{
+  margin-top:28px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:26px 28px;backdrop-filter:blur(8px);
+}
+.quote-mark{font-family:'Alfa Slab One',serif;font-size:2.3rem;line-height:.7;color:var(--tan-soft);display:block;margin-bottom:12px}
+.quote-card blockquote{margin:0;font-size:1.09rem;line-height:1.58;color:#fff}
+.quote-card cite{
+  display:flex;align-items:center;gap:10px;margin-top:18px;font-style:normal;
+  font-size:.9rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tan-soft);
+}
+.feature-media{border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(20,3,7,.45);border:1px solid rgba(255,255,255,.16)}
+.feature-media img{width:100%;height:clamp(280px,42vh,430px);object-fit:cover}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gal figure{margin:0;border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.gal .ph{overflow:hidden}
+.gal img{width:100%;height:250px;object-fit:cover;transition:transform 1.1s var(--ease)}
+.gal figure:hover img{transform:scale(1.055)}
+.gal figcaption{padding:16px 20px 18px;font-size:.95rem;color:var(--ink-soft);font-weight:600}
+
+/* ---------- reviews ---------- */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;
+  box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+}
+.rev:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.rev .stars{color:var(--tan);margin-bottom:14px}
+.rev .stars svg{width:16px;height:16px}
+.rev blockquote{margin:0;font-size:1rem;line-height:1.62;color:var(--ink);flex:1}
+.rev-by{
+  margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft);
+  display:flex;align-items:center;gap:11px;
+}
+.rev-av{
+  width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--tan-tint);border:1px solid rgba(193,144,79,.4);
+  font-family:'Alfa Slab One',serif;font-size:.85rem;color:var(--burgundy);
+}
+.rev-name{display:block;font-weight:700;font-size:.97rem;line-height:1.3}
+.rev-src{font-size:.83rem;color:var(--ink-faint);line-height:1.3}
+.score{
+  grid-column:span 1;background:linear-gradient(155deg,#241a1d 0%,#140d10 100%);color:#fff;
+  border-radius:var(--radius);padding:32px 28px;display:flex;flex-direction:column;justify-content:center;
+  box-shadow:var(--shadow-md);border:1px solid rgba(255,255,255,.08);
+}
+.score-num{font-family:'Alfa Slab One',serif;font-size:3.3rem;line-height:1;color:var(--tan-soft)}
+.score .stars{color:var(--tan-soft);margin:14px 0 10px}
+.score .stars svg{width:18px;height:18px}
+.score-lbl{font-size:.98rem;color:rgba(255,255,255,.78);font-weight:600}
+.score-hr{height:1px;background:rgba(255,255,255,.14);margin:20px 0}
+.score-foot{font-size:.9rem;color:rgba(255,255,255,.6)}
+
+/* ---------- area + hours ---------- */
+.area-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.area-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.area-list li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 18px;
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);box-shadow:var(--shadow-sm);
+}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-md);overflow:hidden}
+.card-head{padding:22px 26px 18px;border-bottom:1px solid var(--line-soft);display:flex;align-items:center;gap:12px}
+.card-head h3{font-size:1.1rem}
+.card-head .svc-icon{width:42px;height:42px;border-radius:12px;margin:0}
+.card-head .svc-icon svg{width:21px;height:21px}
+.hours{list-style:none;margin:0;padding:8px 26px 6px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line-soft);font-size:.98rem}
+.hours li:last-child{border-bottom:0}
+.hours .day{font-weight:600;color:var(--ink-soft)}
+.hours .time{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.hours .closed{color:var(--ink-faint);font-weight:500}
+.card-foot{padding:18px 26px 24px;border-top:1px solid var(--line-soft);background:var(--tan-tint)}
+.card-foot p{font-size:.94rem;color:var(--ink-soft)}
+.contact-line{display:flex;align-items:center;gap:12px;margin-top:16px}
+.contact-line .ic{
+  width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:#fff;border:1px solid var(--line);color:var(--burgundy);
+}
+.contact-line .ic svg{width:19px;height:19px}
+.contact-line a{font-family:'Alfa Slab One',serif;font-size:1.22rem;color:var(--burgundy);text-decoration:none}
+.contact-line a:hover{color:var(--burgundy-lift)}
+.contact-line span{display:block;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint);font-weight:600}
+
+/* ---------- final cta ---------- */
+.cta{position:relative;overflow:hidden;isolation:isolate;text-align:center;color:#fff}
+.cta-media{position:absolute;inset:0;z-index:-2}
+.cta-media img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,rgba(45,7,14,.93) 0%,rgba(60,10,19,.86) 55%,rgba(60,10,19,.7) 100%)}
+.cta h2{color:#fff;font-size:clamp(1.72rem,3.4vw,2.85rem);line-height:1.14;max-width:20ch;margin:0 auto}
+.cta p{margin:20px auto 0;max-width:52ch;color:rgba(255,255,255,.86);font-size:1.05rem}
+.cta .btn{margin-top:30px}
+.cta-meta{margin-top:22px;font-size:.94rem;color:rgba(255,255,255,.7)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#170f12;color:rgba(255,255,255,.68);padding-top:56px;padding-bottom:34px;font-size:.96rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.foot-brand .monogram{box-shadow:none}
+.foot-brand .brand-name{color:#fff}
+.foot-brand .brand-sub{color:rgba(255,255,255,.5)}
+.site-footer h4{
+  font-family:'Mukta',sans-serif;font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--tan-soft);margin:0 0 14px;font-weight:700;
+}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:8px;line-height:1.5}
+.site-footer a{color:rgba(255,255,255,.78);text-decoration:none}
+.site-footer a:hover{color:var(--tan-soft)}
+.foot-phone{font-family:'Alfa Slab One',serif;font-size:1.25rem;color:#fff!important;text-decoration:none}
+.foot-bottom{
+  margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;
+  font-size:.88rem;color:rgba(255,255,255,.48);
+}
+.foot-bottom a{color:rgba(255,255,255,.62)}
+
+/* ---------- reveals (JS-gated) ---------- */
+.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+.js .d1{transition-delay:.1s}.js .d2{transition-delay:.2s}.js .d3{transition-delay:.3s}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.005)}}
+.js .hero-media img{animation:kb 14s var(--ease) forwards}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1!important;transform:none!important;filter:none!important}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .feature-grid{grid-template-columns:1fr;gap:34px}
+  .area-grid{grid-template-columns:1fr;gap:32px}
+  .svc-grid,.rev-grid,.gal{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .nav{display:none}
+}
+@media (max-width:760px){
+  .strip-grid{grid-template-columns:repeat(2,1fr);gap:0}
+  .strip-cell{border-right:0;border-bottom:1px solid var(--line-soft);padding:16px 10px}
+  .strip-cell:nth-child(3),.strip-cell:nth-child(4){border-bottom:0}
+  .strip-cell:nth-child(odd){border-right:1px solid var(--line-soft)}
+}
+@media (max-width:680px){
+  body{font-size:16.5px}
+  .wrap{padding-left:18px;padding-right:18px}
+  .band{padding-top:62px;padding-bottom:62px}
+  .svc-grid,.rev-grid,.gal{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .hero-in{padding-top:52px;padding-bottom:78px}
+  .hero-cta .btn{width:100%}
+  .sec-head{margin-bottom:32px}
+  .gal img{height:220px}
+}
+@media (max-width:600px){
+  .header-call .full{display:none}
+  .header-call{padding:11px 16px;min-width:52px}
+  .brand-sub{display:none}
+  .monogram{width:42px;height:42px;font-size:.95rem}
+  .brand-name{font-size:.95rem}
+}
+@media (max-width:420px){
+  .trust-chip{padding:12px 16px;gap:8px 12px}
+  .chip-div{display:none}
+  .chip-cell{font-size:.9rem}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top">
+      <span class="monogram">C&amp;S</span>
+      <span class="brand-text">
+        <span class="brand-name">C&amp;S Mobile RV Services</span>
+        <span class="brand-sub">Lake Wales, Florida</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#warranty">Warranty Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+    </nav>
+    <a class="btn btn-primary header-call" href="tel:+18636048493" aria-label="Call C and S Mobile RV Services at (863) 604-8493">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="full">(863) 604-8493</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1652904276139-878ff8f3c9ab?q=75&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Class A motorhome parked at a wooded campsite with its awning extended">
+    </div>
+    <div class="wrap hero-in">
+      <p class="eyebrow on-dark">Mobile RV Repair &middot; Lake Wales, FL</p>
+      <h1>RV repair that comes <span class="accent">to your site</span></h1>
+      <p class="hero-sub">Chris &amp; Stacey run C&amp;S Mobile RV Services &mdash; mobile repair, maintenance
+        and air conditioning work for motorhomes, travel trailers and fifth wheels across Polk County.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+18636048493">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (863) 604-8493
+        </a>
+        <a class="btn btn-ghost" href="#services">See what we work on</a>
+      </div>
+      <div class="trust-chip">
+        <span class="chip-cell">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <strong>5.0</strong> from 33 Google reviews
+        </span>
+        <span class="chip-div" aria-hidden="true"></span>
+        <span class="chip-cell">Owned and run by Chris &amp; Stacey</span>
+        <span class="chip-div" aria-hidden="true"></span>
+        <span class="chip-cell">Fully mobile</span>
+      </div>
+    </div>
+    <div class="hero-sweep" aria-hidden="true"></div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="strip">
+    <div class="wrap">
+      <div class="strip-grid">
+        <div class="strip-cell reveal">
+          <div class="strip-num">5.0</div>
+          <div class="strip-lbl">Google rating</div>
+        </div>
+        <div class="strip-cell reveal d1">
+          <div class="strip-num">33</div>
+          <div class="strip-lbl">Google reviews</div>
+        </div>
+        <div class="strip-cell reveal d2">
+          <div class="strip-num">Chris &amp; Stacey</div>
+          <div class="strip-lbl">The owners you deal with</div>
+        </div>
+        <div class="strip-cell reveal d3">
+          <div class="strip-num">Mobile</div>
+          <div class="strip-lbl">We come to your RV</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What we work on</p>
+        <h2>Mobile RV repair and maintenance, done where your rig sits</h2>
+        <p class="lead">C&amp;S is a mobile operation. Instead of dropping your RV at a shop and waiting weeks
+          for a bay, Chris comes out to your site with the tools and the diagnosis.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2v20M14.5 2v20M2 9.5h20M2 14.5h20"/><rect x="2" y="2" width="20" height="20" rx="3"/></svg></div>
+          <h3>RV air conditioning</h3>
+          <p>Rooftop air conditioning is the job customers call about most &mdash; diagnosis, repair and
+            full unit replacement on motorhomes and towables.</p>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
+          <h3>Manufacturer warranty work</h3>
+          <p>When a failure should be the manufacturer's responsibility, C&amp;S documents it and makes the
+            case on your behalf &mdash; including a job that ended with two air conditioners replaced under warranty.</p>
+        </article>
+        <article class="svc reveal d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3l9.4-9.4z"/><path d="M14.7 6.3L18 3l3 3-3.3 3.3"/></svg></div>
+          <h3>General RV repair</h3>
+          <p>Customers describe Chris as prompt and very knowledgeable about RV repair, at rates they call
+            reasonable and fair. Call and describe the problem &mdash; you will get a straight answer.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h2l1.5-5h11L19 17h2"/><path d="M5 17a2 2 0 1 0 4 0 2 2 0 0 0-4 0zM15 17a2 2 0 1 0 4 0 2 2 0 0 0-4 0z"/><path d="M7.5 12V7h9v5"/></svg></div>
+          <h3>Fifth wheels &amp; travel trailers</h3>
+          <p>Towables get the same treatment as motorhomes &mdash; ongoing maintenance and repair work on
+            fifth wheels is a regular part of the week.</p>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17z"/><path d="M12 7.5v4.7l3 1.8"/></svg></div>
+          <h3>Routine maintenance</h3>
+          <p>Staying ahead of the failures. Regular maintenance on the systems that strand people &mdash;
+            handled on a schedule that works around your travel plans.</p>
+        </article>
+        <article class="svc reveal d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>We come to you</h3>
+          <p>Your driveway, your RV park site, your storage lot. C&amp;S is mobile by design, which is what
+            makes it workable for people living in their rigs.</p>
+        </article>
+      </div>
+      <p class="svc-note reveal">Not sure whether it is something C&amp;S handles? Call and ask. Chris will
+        tell you plainly either way &mdash; customers repeatedly mention that he returns calls and text
+        messages promptly.</p>
+    </div>
+  </section>
+
+  <!-- WARRANTY FEATURE -->
+  <section id="warranty" class="band feature">
+    <div class="wrap">
+      <div class="feature-grid">
+        <div class="reveal">
+          <p class="eyebrow on-dark">The warranty fight</p>
+          <h2>Two rooftop air conditioners, replaced by the manufacturer</h2>
+          <p>Plenty of shops will sell you a new rooftop unit. Fewer will take the time to build the case
+            that the failure belongs to the manufacturer in the first place.</p>
+          <p>That is exactly what happened on one C&amp;S job: both of a customer's RV air conditioners
+            ended up replaced by the manufacturer, with the customer kept informed the whole way through.
+            It is the kind of work that costs C&amp;S a sale and saves the customer a small fortune.</p>
+          <div class="quote-card">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <blockquote>They worked on my RV ACs and were able to get the manufacture to replace both of
+              them. Really really good work and great communication. Could not be any happier with the
+              service.</blockquote>
+            <cite>
+              <span class="stars" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </span>
+              Dariel P.
+            </cite>
+          </div>
+        </div>
+        <div class="feature-media reveal d1">
+          <img src="https://images.unsplash.com/photo-1780387910369-e6077eed232b?q=75&amp;w=1100&amp;auto=format&amp;fit=crop" alt="Rooftop air conditioning unit mounted on the curved roof of an RV">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="band band-mist">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">On the road</p>
+        <h2>Motorhomes, towables, and the people who live in them</h2>
+        <p class="lead">Polk County fills up with RVs every winter. C&amp;S works on them where they are
+          parked &mdash; campgrounds, RV parks, driveways and storage lots.</p>
+      </div>
+      <div class="gal">
+        <figure class="reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1596470689751-54f9687c1b7f?q=75&amp;w=900&amp;auto=format&amp;fit=crop" alt="Class C motorhome set up at a wooded campsite with two people sitting outside" loading="lazy"></div>
+          <figcaption>Service at the campsite, not at a shop across the county</figcaption>
+        </figure>
+        <figure class="reveal d1">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1596470690184-104ca02cb57c?q=75&amp;w=900&amp;auto=format&amp;fit=crop" alt="Couple loading gear into the exterior storage bay of a Class A motorhome" loading="lazy"></div>
+          <figcaption>Work scheduled around your travel plans</figcaption>
+        </figure>
+        <figure class="reveal d2">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1645533922376-d459bb0d01df?q=75&amp;w=900&amp;auto=format&amp;fit=crop" alt="Close-up of an exterior appliance vent on the aluminum side of an RV" loading="lazy"></div>
+          <figcaption>Systems and appliances, diagnosed on site</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What customers say</p>
+        <h2>Thirty-three reviews, every one of them five stars</h2>
+        <p class="lead">Reviews below are quoted word for word from C&amp;S Mobile RV Services' Google
+          Business Profile.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <span class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <blockquote>The customer service is truly five star and every interaction showed us we were
+            working with good people who genuinely care about their customers. Chris and Stacey are not
+            only trustworthy and transparent, but also more than fair in their pricing. What really stood
+            out while working with them is how they consistently when above and beyond to make sure we
+            were taken care of and well informed. We couldn't be more impressed with the level of service
+            and we would recommend to anyone without hesitation.</blockquote>
+          <div class="rev-by"><span class="rev-av">LW</span><span><span class="rev-name">Lesley W.</span><span class="rev-src">Google review</span></span></div>
+        </article>
+        <article class="rev reveal d1">
+          <span class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <blockquote>Chris and Stacey are good honest business owners. They have been unbelievably
+            knowledgeable about maintenance and repair of my 5th wheel and go the extra mile to assist
+            their customers. They arrive when they say and return your phone calls or text messages
+            promptly! As an older woman I am so grateful to have found them. Total peace of mind!!!!</blockquote>
+          <div class="rev-by"><span class="rev-av">JM</span><span><span class="rev-name">Jane M.</span><span class="rev-src">Google review</span></span></div>
+        </article>
+        <div class="score reveal d2">
+          <div class="score-num">5.0</div>
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <div class="score-lbl">Average across 33 Google reviews</div>
+          <div class="score-hr" aria-hidden="true"></div>
+          <div class="score-foot">A perfect rating with no rounding &mdash; C&amp;S Mobile RV Services has
+            not picked up a single review below five stars.</div>
+        </div>
+        <article class="rev reveal">
+          <span class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <blockquote>Chris and Stacey are amazing people . Very accomodating with flexible time and
+            knowlegable. Very reasonable prices and the most important for all of us ,,,R,V community is
+            TRUST. They are true and sincere. That is priceless. Recommend them 100%
+            Great team.</blockquote>
+          <div class="rev-by"><span class="rev-av">EE</span><span><span class="rev-name">Esther E.</span><span class="rev-src">Google review</span></span></div>
+        </article>
+        <article class="rev reveal d1">
+          <span class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <blockquote>Chris was prompt, curtious and very knowledgeable about rv repair. Very reasonable
+            rates. Does not gouge. I am very happy with his work and highly recommend him for your rv
+            repair needs.</blockquote>
+          <div class="rev-by"><span class="rev-av">TB</span><span><span class="rev-name">Thomas B.</span><span class="rev-src">Google review</span></span></div>
+        </article>
+        <article class="rev reveal d2">
+          <span class="stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <blockquote>They worked on my RV ACs and were able to get the manufacture to replace both of
+            them. Really really good work and great communication. Could not be any happier with the
+            service.</blockquote>
+          <div class="rev-by"><span class="rev-av">DP</span><span><span class="rev-name">Dariel P.</span><span class="rev-src">Google review</span></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA + HOURS -->
+  <section id="area" class="band band-tan">
+    <div class="wrap">
+      <div class="area-grid">
+        <div class="reveal">
+          <p class="eyebrow">Service area</p>
+          <h2>Based in Lake Wales, working across Polk County</h2>
+          <p class="lead" style="margin-top:18px">C&amp;S Mobile RV Services is a mobile business &mdash;
+            there is no shop to drive to. Chris travels out to wherever the RV is sitting, from Lake Wales
+            up through Winter Haven and down the Sebring corridor.</p>
+          <ul class="area-list">
+            <li>Lake Wales</li>
+            <li>Winter Haven</li>
+            <li>Babson Park</li>
+            <li>Frostproof</li>
+            <li>Dundee</li>
+            <li>Haines City</li>
+            <li>Bartow</li>
+            <li>Lakeland</li>
+            <li>Polk County RV parks</li>
+            <li>Sebring corridor</li>
+          </ul>
+          <p class="lead" style="margin-top:22px;font-size:.98rem">Outside the list? Call and ask &mdash;
+            travel is part of the job.</p>
+        </div>
+        <div class="card reveal d1">
+          <div class="card-head">
+            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.3 2"/></svg></div>
+            <h3>Hours</h3>
+          </div>
+          <ul class="hours">
+            <li><span class="day">Monday</span><span class="time">9:00 AM &ndash; 6:00 PM</span></li>
+            <li><span class="day">Tuesday</span><span class="time">9:00 AM &ndash; 6:00 PM</span></li>
+            <li><span class="day">Wednesday</span><span class="time">9:00 AM &ndash; 6:00 PM</span></li>
+            <li><span class="day">Thursday</span><span class="time">9:00 AM &ndash; 6:00 PM</span></li>
+            <li><span class="day">Friday</span><span class="time">9:00 AM &ndash; 6:00 PM</span></li>
+            <li><span class="day">Saturday</span><span class="time">9:00 AM &ndash; 4:00 PM</span></li>
+            <li><span class="day">Sunday</span><span class="time closed">Closed</span></li>
+          </ul>
+          <div class="card-foot">
+            <p>Scheduling is flexible &mdash; customers mention Chris &amp; Stacey working around their
+              travel plans. Call or text and they will find a time.</p>
+            <div class="contact-line">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span>
+                <span>Call or text</span>
+                <a href="tel:+18636048493">(863) 604-8493</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="band cta">
+    <div class="cta-media">
+      <img src="https://images.unsplash.com/photo-1596470693312-9a3686a0af0f?q=75&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Class C motorhome on a road through pine woods in late afternoon light" loading="lazy">
+    </div>
+    <div class="wrap">
+      <h2>Tell Chris what your RV is doing</h2>
+      <p>One call, a straight answer, and a mobile visit scheduled around where you are parked.
+        No shop drop-off, no waiting list for a service bay.</p>
+      <a class="btn btn-tan" href="tel:+18636048493">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (863) 604-8493
+      </a>
+      <p class="cta-meta">Mon&ndash;Fri 9:00 AM &ndash; 6:00 PM &middot; Sat 9:00 AM &ndash; 4:00 PM &middot; Lake Wales, FL</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="monogram">C&amp;S</span>
+          <span class="brand-text">
+            <span class="brand-name">C&amp;S Mobile RV Services</span>
+            <span class="brand-sub">Mobile RV repair</span>
+          </span>
+        </div>
+        <p>Mobile RV repair, maintenance and air conditioning work for motorhomes, travel trailers and
+          fifth wheels. Owned and run by Chris &amp; Stacey out of Lake Wales, Florida.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="foot-phone" href="tel:+18636048493">(863) 604-8493</a></li>
+          <li>Lake Wales, FL 33853</li>
+          <li>Mobile service &mdash; we come to you</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon &ndash; Fri: 9:00 AM &ndash; 6:00 PM</li>
+          <li>Saturday: 9:00 AM &ndash; 4:00 PM</li>
+          <li>Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 C&amp;S Mobile RV Services. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document.documentElement;
+  d.className+=' js';
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.reveal');
+  if(rm||!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++){els[i].classList.add('in');}
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{threshold:0,rootMargin:'0px 0px 12% 0px'});
+  for(var j=0;j<els.length;j++){io.observe(els[j]);}
+  window.addEventListener('load',function(){
+    setTimeout(function(){
+      document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+        if(el.getBoundingClientRect().top<window.innerHeight){el.classList.add('in');}
+      });
+    },260);
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"C&S Mobile RV Services",
+  "description":"Mobile RV repair, maintenance and air conditioning service for motorhomes, travel trailers and fifth wheels in Lake Wales and Polk County, Florida.",
+  "telephone":"+1-863-604-8493",
+  "url":"https://wilsoninnovations.net/cs-mobile-rv/",
+  "image":"https://images.unsplash.com/photo-1652904276139-878ff8f3c9ab?q=75&w=1600&auto=format&fit=crop",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"Lake Wales",
+    "addressRegion":"FL",
+    "postalCode":"33853",
+    "addressCountry":"US"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Lake Wales"},
+    {"@type":"City","name":"Winter Haven"},
+    {"@type":"City","name":"Babson Park"},
+    {"@type":"City","name":"Frostproof"},
+    {"@type":"City","name":"Dundee"},
+    {"@type":"City","name":"Haines City"},
+    {"@type":"City","name":"Bartow"},
+    {"@type":"City","name":"Lakeland"},
+    {"@type":"AdministrativeArea","name":"Polk County, Florida"}
+  ],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"33","bestRating":"5"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"16:00"}
+  ]
+}
+</script>
+
+</body>
+</html>
